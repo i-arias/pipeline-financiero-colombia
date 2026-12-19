@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "ask": [
+      "Bash(aws *)",
+      "PowerShell(aws *)",
+      "Bash(terraform apply *)",
+      "PowerShell(terraform apply *)",
+      "Bash(git push *)",
+      "PowerShell(git push *)"
+    ],
+    "deny": [
+      "Bash(terraform destroy *)",
+      "PowerShell(terraform destroy *)",
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Read(~/.aws/**)"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+# Secretos y credenciales: nunca van a GitHub
+.env
+.env.*
+*.pem
+
+# Python: entorno virtual y archivos compilados (se regeneran solos)
+__pycache__/
+.venv/
+
+# Terraform (módulo 6): el estado puede contener datos sensibles
+.terraform/
+*.tfstate
+*.tfstate.backup
+
+# Datos descargados y bases de DuckDB locales (se regeneran con el pipeline)
+data/
+*.duckdb
+*.duckdb.wal
+
+# Configuración personal de Claude Code (la compartida es .claude/settings.json)
+.claude/settings.local.json
+
+# Notas personales de estudio: se quedan en este PC, no van al portafolio
+CLAUDE.md
+instrucciones.md
+docs/bitacora.md
+docs/progreso.md
+sql/ejercicios/
